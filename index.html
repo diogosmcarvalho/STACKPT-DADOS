@@ -17,6 +17,7 @@ label{font-size:14px;display:block;margin:6px 0}footer{font-size:11px;color:#778
 <label><input type="checkbox" id="acp" style="width:auto"> Sou sócio ACP</label>
 <label><input type="checkbox" id="ageas" style="width:auto"> Sou cliente Ageas</label>
 <label><input type="checkbox" id="cartao" style="width:auto" checked> Cartão com 1% de volta</label>
+<label><input type="checkbox" id="espanha" style="width:auto"> Incluir ofertas só de Espanha</label>
 <div id="res"></div></main>
 <footer>Dados vivos de github.com/diogosmcarvalho/STACKPT-DADOS · taxas "até" são tetos, não garantias</footer>
 <script>
@@ -29,7 +30,7 @@ function render(){
   const clubes={ACP:$('acp').checked,'Mundo Ageas':$('ageas').checked};
   const lojas=D.lojas.filter(l=>!q||l.nome.toLowerCase().includes(q)).slice(0,q?20:12);
   $('res').innerHTML=lojas.map(l=>{
-    const os=[...l.ofertas].sort((a,b)=>score(b)-score(a));
+    const os=[...l.ofertas].filter(o=>$('espanha').checked||o.pais!=='ES').sort((a,b)=>score(b)-score(a)); if(!os.length) return '';
     const disp=os.filter(o=>!o.clube||clubes[o.clube]);
     const m=disp[0];const extra=$('cartao').checked?valor*0.01:0;
     return `<section class="loja"><h2 style="margin:0">${l.nome}</h2>`+
@@ -37,6 +38,7 @@ function render(){
     os.map(o=>{const bloq=o.clube&&!clubes[o.clube];return `<div class="oferta" style="${bloq?'opacity:.45':''}"><div><b>${o.portal}</b> <span class="tags">${o.clube?'requer '+o.clube+' · ':''}${o.modalidade||''}</span><div class="notas">${o.notas||''} · verificado ${o.verificado||''}</div></div><div style="text-align:right"><div class="taxa">${o.tipo==='ate'?'até ':''}${String(o.taxa).replace('.',',')}%</div><div>${eur(valor*o.taxa/100)}</div>${o.url?`<a class="btn" href="${o.url}" target="_blank" rel="noopener">Ativar</a>`:''}</div></div>`}).join('')+
     `</section>`}).join('')||'<p>Sem resultados.</p>';
 }
-['q','valor','acp','ageas','cartao'].forEach(id=>$(id).addEventListener('input',render));
+['q','valor','acp','ageas','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
+['acp','ageas','cartao','espanha'].forEach(id=>{const v=localStorage.getItem('stackpt-'+id);if(v!==null)$(id).checked=v==='1';$(id).addEventListener('change',()=>localStorage.setItem('stackpt-'+id,$(id).checked?'1':'0'))});
 fetch(URL_DADOS).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('res').innerHTML='<p>Sem ligação aos dados.</p>'});
 </script></body></html>
