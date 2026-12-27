@@ -96,25 +96,6 @@
       ]
     },
     {
-      "nome": "MediaMarkt",
-      "dominios": [
-        "mediamarkt.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 3.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt/shops/mediamarkt-es",
-          "notas": "loja Media Markt ES nao PT; categorias 0.3 a 3; 1.65 maioria categorias; 3 cabos",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
       "nome": "El Corte Inglés",
       "dominios": [
         "elcorteingles.pt"
@@ -1302,7 +1283,9 @@
     },
     {
       "nome": "Darty",
-      "dominios": [],
+      "dominios": [
+        "darty.pt"
+      ],
       "ofertas": [
         {
           "portal": "Beruby",
