@@ -1333,6 +1333,18 @@
           "clube": null,
           "verificado": "2026-12-27",
           "pais": "PT"
+        },
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 4,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "gift card clube -4%",
+          "modalidade": "Gift card (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
         }
       ]
     },
@@ -1407,6 +1419,18 @@
           "clube": null,
           "verificado": "2026-12-27",
           "pais": "PT"
+        },
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 6,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "gift card clube -6%",
+          "modalidade": "Gift card (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
         }
       ]
     },
@@ -1641,6 +1665,126 @@
           "clube": null,
           "verificado": "2026-12-27",
           "pais": "PT"
+        }
+      ]
+    },
+    {
+      "nome": "Hotéis.com",
+      "dominios": [
+        "hoteis.com"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 7,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "cashback clube até 7% em alojamento",
+          "modalidade": "Conta Cashback (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "NH Hotel Group",
+      "dominios": [
+        "nh-hotels.com"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 10,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "cashback clube até 10%",
+          "modalidade": "Conta Cashback (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "Pestana Hotel Group",
+      "dominios": [
+        "pestana.com"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 8,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "gift card clube -8%",
+          "modalidade": "Gift card (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "Logitravel",
+      "dominios": [
+        "logitravel.pt"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 4,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "cashback clube -4% e até 3% noutras categorias",
+          "modalidade": "Conta Cashback (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "SANA Hotels",
+      "dominios": [
+        "sanahotels.com"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 3,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "cashback clube -3%",
+          "modalidade": "Conta Cashback (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "Odisseias",
+      "dominios": [
+        "odisseias.pt"
+      ],
+      "ofertas": [
+        {
+          "portal": "Mundo Ageas",
+          "taxa": 5,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+          "notas": "gift card clube -5%",
+          "modalidade": "Gift card (clube)",
+          "clube": "Mundo Ageas",
+          "pais": "PT",
+          "verificado": "2026-12-26"
         }
       ]
     }
