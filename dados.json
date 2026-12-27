@@ -709,6 +709,18 @@
           "clube": null,
           "verificado": "2026-12-26",
           "pais": "PT"
+        },
+        {
+          "portal": "Beruby",
+          "taxa": 0,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/booking-com",
+          "notas": "sem cashback atualmente (0%)",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
         }
       ]
     },
@@ -1685,6 +1697,54 @@
           "clube": "Mundo Ageas",
           "pais": "PT",
           "verificado": "2026-12-26"
+        },
+        {
+          "portal": "Beruby",
+          "taxa": 4,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/hoteles-com",
+          "notas": "site espanhol; hotel 4, carro 1.2, com cupao 0",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "ES",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "LetyShops",
+          "taxa": 2.65,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://letyshops.com/pt-en/shops/hoteles-com-es",
+          "notas": "Hotels.com ES; estadia 2.65, carro 0.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "ES",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Picodi",
+          "taxa": 1,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.picodi.com/pt/hoteis-com",
+          "notas": "ate 1 sem categorias publicadas",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Cashback.pt",
+          "taxa": 3,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://www.cashback.pt/retailer/hoteis-com",
+          "notas": "hoteis 3, vacation rentals 1.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
         }
       ]
     },
@@ -1705,6 +1765,30 @@
           "clube": "Mundo Ageas",
           "pais": "PT",
           "verificado": "2026-12-26"
+        },
+        {
+          "portal": "Beruby",
+          "taxa": 3.5,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/minor-hoteis-(antes-nh-hoteis)",
+          "notas": "reserva NH 3.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Picodi",
+          "taxa": 1,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://www.picodi.com/pt/nh-hotels",
+          "notas": "sem categorias publicadas",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
         }
       ]
     },
@@ -1745,6 +1829,54 @@
           "clube": "Mundo Ageas",
           "pais": "PT",
           "verificado": "2026-12-26"
+        },
+        {
+          "portal": "Beruby",
+          "taxa": 3.1,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/logitravel",
+          "notas": "voo+hotel/pacotes 3.1; hotel/cruzeiros 2.76",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "LetyShops",
+          "taxa": 1.9,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://letyshops.com/pt-en/shops/logitravel-pt",
+          "notas": "hotel 1.9, voos 0.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Picodi",
+          "taxa": 3.6,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.picodi.com/pt/logitravel",
+          "notas": "sem categorias publicadas",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Cashback.pt",
+          "taxa": 2.5,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.cashback.pt/retailer/logitravel",
+          "notas": "hoteis ate 2.5, pacotes 2, cruzeiros 1",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
         }
       ]
     },
@@ -1785,6 +1917,138 @@
           "clube": "Mundo Ageas",
           "pais": "PT",
           "verificado": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "nome": "Expedia",
+      "dominios": [
+        "expedia.pt"
+      ],
+      "ofertas": [
+        {
+          "portal": "Beruby",
+          "taxa": 3.5,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/expedia",
+          "notas": "Expedia.es; hotel 3.5, hotel+voo 2.35, voo 0.75€, carro 4.50€",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "ES",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Cashback.pt",
+          "taxa": 4,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.cashback.pt/retailer/expedia",
+          "notas": "hoteis 4, pacotes 2, carros 1.5, voos 0.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "nome": "Agoda",
+      "dominios": [
+        "agoda.com"
+      ],
+      "ofertas": [
+        {
+          "portal": "Beruby",
+          "taxa": 4.2,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/agoda",
+          "notas": "reserva hotel concluida 4.2; outros 0",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "LetyShops",
+          "taxa": 3,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://letyshops.com/pt-en/shops/agoda-eu",
+          "notas": "so reserva hotel",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Picodi",
+          "taxa": 4.3,
+          "tipo": "garantida",
+          "valorFixo": null,
+          "url": "https://www.picodi.com/pt/agoda",
+          "notas": "sem categorias publicadas",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "nome": "eDreams",
+      "dominios": [
+        "edreams.pt"
+      ],
+      "ofertas": [
+        {
+          "portal": "Beruby",
+          "taxa": 4.2,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://pt.beruby.com/edreams",
+          "notas": "hotel Prime 1a vez 4.2; hotel 1.4; carro 4.2; min 20€",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "LetyShops",
+          "taxa": 3,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://letyshops.com/pt-en/shops/edreams-pt",
+          "notas": "hotel 3, carro 1.5, voos 1; min 20€",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Picodi",
+          "taxa": 4.3,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.picodi.com/pt/edreams",
+          "notas": "sem categorias publicadas",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
+        },
+        {
+          "portal": "Cashback.pt",
+          "taxa": 6,
+          "tipo": "ate",
+          "valorFixo": null,
+          "url": "https://www.cashback.pt/retailer/edreams",
+          "notas": "carros 6, hoteis 3, pacotes 1, voos 0.5",
+          "modalidade": "Cashback portal",
+          "clube": null,
+          "pais": "PT",
+          "verificado": "2026-12-27"
         }
       ]
     }
