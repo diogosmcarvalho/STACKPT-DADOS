@@ -60,5 +60,5 @@ function renderIndex(){
 }
 ['q','valor','acp','ageas','fnac','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
 ['acp','ageas','fnac','cartao','espanha'].forEach(id=>{const v=localStorage.getItem('stackpt-'+id);if(v!==null)$(id).checked=v==='1';$(id).addEventListener('change',()=>localStorage.setItem('stackpt-'+id,$(id).checked?'1':'0'))});
-fetch(URL_DADOS).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('res').innerHTML='<p>Sem ligação aos dados.</p>'});
+fetch(URL_DADOS+'?t='+Date.now()).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('res').innerHTML='<p>Sem ligação aos dados.</p>'});
 </script></body></html>
