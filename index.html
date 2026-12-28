@@ -55,7 +55,7 @@ function renderIndex(){
     const best=os.length?Math.max(...os.map(o=>o.taxa)):0;
     const ate=os.some(o=>o.taxa===best&&o.tipo==='ate');
     const dom=(l.dominios&&l.dominios[0])||'';
-    const logo=dom?`<img src="https://icons.duckduckgo.com/ip3/${dom}.ico" alt="" loading="lazy" onerror="this.outerHTML='<div class=ini>${l.nome.slice(0,1)}</div>'">`:`<div class="ini">${l.nome.slice(0,1)}</div>`;
+    const logo=dom?`<img src="https://icon.horse/icon/${dom}" alt="" loading="lazy" onerror="this.outerHTML='<div class=ini>${l.nome.slice(0,1)}</div>'">`:`<div class="ini">${l.nome.slice(0,1)}</div>`;
     return `<div class="tile" onclick="document.getElementById('q').value='${l.nome.replace(/'/g,"")}';renderIndex();render();window.scrollTo(0,0)">${logo}<b>${l.nome}</b><span>${ate?'até ':''}${String(best).replace('.',',')}%</span></div>`}).join('')+'</div>';
 }
 ['q','valor','acp','ageas','fnac','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
