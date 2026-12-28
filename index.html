@@ -20,6 +20,7 @@ h2.sec{font-size:16px;margin:16px 0 4px}footer{font-size:11px;color:#778;text-al
 <input id="q" placeholder="Pesquisar loja (ex.: Worten, Primark, BP)">
 <input id="valor" type="number" inputmode="decimal" value="100" aria-label="Valor da compra">
 <label><input type="checkbox" id="acp" style="width:auto"> Sou sócio ACP</label>
+<label><input type="checkbox" id="fnac" style="width:auto"> Tenho Cartão FNAC</label>
 <label><input type="checkbox" id="ageas" style="width:auto"> Sou cliente Ageas</label>
 <label><input type="checkbox" id="cartao" style="width:auto" checked> Cartão com 1% de volta</label>
 <label><input type="checkbox" id="espanha" style="width:auto"> Incluir ofertas só de Espanha</label>
@@ -32,7 +33,7 @@ const eur=v=>v.toLocaleString('pt-PT',{style:'currency',currency:'EUR'});
 function score(o){return o.tipo==='ate'?o.taxa*0.5:o.taxa}
 function render(){
   if(!D)return;const q=$('q').value.toLowerCase(),valor=parseFloat($('valor').value)||0;
-  const clubes={ACP:$('acp').checked,'Mundo Ageas':$('ageas').checked};
+  const clubes={ACP:$('acp').checked,'Mundo Ageas':$('ageas').checked,FNAC:$('fnac').checked};
   const lojas=D.lojas.filter(l=>!q||l.nome.toLowerCase().includes(q)).slice(0,q?20:12);
   $('res').innerHTML=lojas.map(l=>{
     const os=[...l.ofertas].filter(o=>$('espanha').checked||o.pais!=='ES').sort((a,b)=>score(b)-score(a)); if(!os.length) return '';
@@ -57,7 +58,7 @@ function renderIndex(){
     const logo=dom?`<img src="https://www.google.com/s2/favicons?domain=${dom}&sz=128" alt="" loading="lazy" onerror="this.outerHTML='<div class=ini>${l.nome.slice(0,1)}</div>'">`:`<div class="ini">${l.nome.slice(0,1)}</div>`;
     return `<div class="tile" onclick="document.getElementById('q').value='${l.nome.replace(/'/g,"")}';renderIndex();render();window.scrollTo(0,0)">${logo}<b>${l.nome}</b><span>${ate?'até ':''}${String(best).replace('.',',')}%</span></div>`}).join('')+'</div>';
 }
-['q','valor','acp','ageas','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
-['acp','ageas','cartao','espanha'].forEach(id=>{const v=localStorage.getItem('stackpt-'+id);if(v!==null)$(id).checked=v==='1';$(id).addEventListener('change',()=>localStorage.setItem('stackpt-'+id,$(id).checked?'1':'0'))});
+['q','valor','acp','ageas','fnac','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
+['acp','ageas','fnac','cartao','espanha'].forEach(id=>{const v=localStorage.getItem('stackpt-'+id);if(v!==null)$(id).checked=v==='1';$(id).addEventListener('change',()=>localStorage.setItem('stackpt-'+id,$(id).checked?'1':'0'))});
 fetch(URL_DADOS).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('res').innerHTML='<p>Sem ligação aos dados.</p>'});
 </script></body></html>
