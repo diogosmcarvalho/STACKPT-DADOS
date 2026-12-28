@@ -9,7 +9,12 @@ main{padding:14px;max-width:560px;margin:auto}input{width:100%;box-sizing:border
 .oferta{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid #eee}
 .taxa{color:#0a7d4f;font-weight:700;font-size:18px}.tags{font-size:11px;color:#567}.notas{font-size:12px;color:#556}
 a.btn{background:#0a7d4f;color:#fff;text-decoration:none;padding:7px 12px;border-radius:8px;font-size:13px}
-label{font-size:14px;display:block;margin:6px 0}footer{font-size:11px;color:#778;text-align:center;padding:16px}</style></head>
+label{font-size:14px;display:block;margin:6px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin:12px 0}
+.tile{background:#fff;border-radius:14px;padding:12px 6px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.06);cursor:pointer;border:1px solid transparent}
+.tile:active{border-color:#0a7d4f}.tile img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#f2f4f2}
+.tile .ini{width:44px;height:44px;margin:auto;border-radius:10px;background:#e7f6ee;color:#0a7d4f;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.tile b{display:block;font-size:12px;margin-top:6px;line-height:1.2}.tile span{font-size:11px;color:#0a7d4f;font-weight:700}
+h2.sec{font-size:16px;margin:16px 0 4px}footer{font-size:11px;color:#778;text-align:center;padding:16px}</style></head>
 <body><header><h1>StackPT</h1><p>O KuantoKusta do cashback: portais + clubes + gift cards + MB WAY + cartão.</p></header>
 <main>
 <input id="q" placeholder="Pesquisar loja (ex.: Worten, Primark, BP)">
@@ -18,7 +23,7 @@ label{font-size:14px;display:block;margin:6px 0}footer{font-size:11px;color:#778
 <label><input type="checkbox" id="ageas" style="width:auto"> Sou cliente Ageas</label>
 <label><input type="checkbox" id="cartao" style="width:auto" checked> Cartão com 1% de volta</label>
 <label><input type="checkbox" id="espanha" style="width:auto"> Incluir ofertas só de Espanha</label>
-<div id="res"></div></main>
+<div id="index"></div><div id="res"></div></main>
 <footer>Dados vivos de github.com/diogosmcarvalho/STACKPT-DADOS · taxas "até" são tetos, não garantias</footer>
 <script>
 const URL_DADOS='https://raw.githubusercontent.com/diogosmcarvalho/STACKPT-DADOS/main/dados.json';
@@ -37,6 +42,20 @@ function render(){
     (m?`<div class="melhor">🏆 Melhor caminho: <b>${m.portal}</b> (${m.modalidade||''}) — <b>${eur(valor*m.taxa/100+extra)}</b> de volta em ${eur(valor)}${extra?' (inclui 1% do cartão)':''}.</div>`:'')+
     os.map(o=>{const bloq=o.clube&&!clubes[o.clube];return `<div class="oferta" style="${bloq?'opacity:.45':''}"><div><b>${o.portal}</b> <span class="tags">${o.clube?'requer '+o.clube+' · ':''}${o.modalidade||''}</span><div class="notas">${o.notas||''} · verificado ${o.verificado||''}</div></div><div style="text-align:right"><div class="taxa">${o.tipo==='ate'?'até ':''}${String(o.taxa).replace('.',',')}%</div><div>${eur(valor*o.taxa/100)}</div>${o.url?`<a class="btn" href="${o.url}" target="_blank" rel="noopener">Ativar</a>`:''}</div></div>`}).join('')+
     `</section>`}).join('')||'<p>Sem resultados.</p>';
+}
+renderIndexOrig=render;render=function(){renderIndex();renderIndexOrig()};
+
+function renderIndex(){
+  if(!D)return;const q=$('q').value.trim();
+  if(q){$('index').innerHTML='';return}
+  const lojas=[...D.lojas].sort((a,b)=>a.nome.localeCompare(b.nome,'pt'));
+  $('index').innerHTML='<h2 class="sec">Todas as marcas ('+lojas.length+')</h2><div class="grid">'+lojas.map(l=>{
+    const os=l.ofertas.filter(o=>$('espanha').checked||o.pais!=='ES');
+    const best=os.length?Math.max(...os.map(o=>o.taxa)):0;
+    const ate=os.some(o=>o.taxa===best&&o.tipo==='ate');
+    const dom=(l.dominios&&l.dominios[0])||'';
+    const logo=dom?`<img src="https://www.google.com/s2/favicons?domain=${dom}&sz=128" alt="" loading="lazy" onerror="this.outerHTML='<div class=ini>${l.nome.slice(0,1)}</div>'">`:`<div class="ini">${l.nome.slice(0,1)}</div>`;
+    return `<div class="tile" onclick="document.getElementById('q').value='${l.nome.replace(/'/g,"")}';renderIndex();render();window.scrollTo(0,0)">${logo}<b>${l.nome}</b><span>${ate?'até ':''}${String(best).replace('.',',')}%</span></div>`}).join('')+'</div>';
 }
 ['q','valor','acp','ageas','cartao','espanha'].forEach(id=>$(id).addEventListener('input',render));
 ['acp','ageas','cartao','espanha'].forEach(id=>{const v=localStorage.getItem('stackpt-'+id);if(v!==null)$(id).checked=v==='1';$(id).addEventListener('change',()=>localStorage.setItem('stackpt-'+id,$(id).checked?'1':'0'))});
