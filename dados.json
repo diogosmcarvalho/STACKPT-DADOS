@@ -1280,11 +1280,11 @@
    "ofertas": [
     {
      "portal": "MB WAY UP!",
-     "taxa": 2.0,
+     "taxa": 5,
      "tipo": "garantida",
      "valorFixo": null,
      "url": "https://www.mbway.pt/semana-do-consumidor/",
-     "notas": "pagar com MB WAY (postos aderentes); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "notas": "5% cashback MB WAY UP postos aderentes (subiu de 2%)",
      "modalidade": "MB WAY",
      "clube": null,
      "verificado": "2026-12-28",
