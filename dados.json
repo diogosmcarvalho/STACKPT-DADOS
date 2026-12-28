@@ -1218,7 +1218,9 @@
   },
   {
    "nome": "Norauto",
-   "dominios": [],
+   "dominios": [
+    "norauto.pt"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1236,7 +1238,9 @@
   },
   {
    "nome": "BP",
-   "dominios": [],
+   "dominios": [
+    "bp.com"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1254,7 +1258,9 @@
   },
   {
    "nome": "Domino's",
-   "dominios": [],
+   "dominios": [
+    "dominos.pt"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1272,7 +1278,9 @@
   },
   {
    "nome": "Globaldata",
-   "dominios": [],
+   "dominios": [
+    "globaldata.pt"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1290,7 +1298,9 @@
   },
   {
    "nome": "iStore",
-   "dominios": [],
+   "dominios": [
+    "istore.pt"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1308,7 +1318,9 @@
   },
   {
    "nome": "Xiaomi",
-   "dominios": [],
+   "dominios": [
+    "mi.com"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1326,7 +1338,9 @@
   },
   {
    "nome": "JOM",
-   "dominios": [],
+   "dominios": [
+    "jom.pt"
+   ],
    "ofertas": [
     {
      "portal": "MB WAY UP!",
@@ -1344,7 +1358,9 @@
   },
   {
    "nome": "Airbnb",
-   "dominios": [],
+   "dominios": [
+    "airbnb.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1374,7 +1390,9 @@
   },
   {
    "nome": "Bolt",
-   "dominios": [],
+   "dominios": [
+    "bolt.eu"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1392,7 +1410,9 @@
   },
   {
    "nome": "Cooltra",
-   "dominios": [],
+   "dominios": [
+    "cooltra.com"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1430,7 +1450,9 @@
   },
   {
    "nome": "GetYourGuide",
-   "dominios": [],
+   "dominios": [
+    "getyourguide.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1460,7 +1482,9 @@
   },
   {
    "nome": "Moeve",
-   "dominios": [],
+   "dominios": [
+    "moeve.es"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1478,7 +1502,9 @@
   },
   {
    "nome": "Nintendo",
-   "dominios": [],
+   "dominios": [
+    "nintendo.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1496,7 +1522,9 @@
   },
   {
    "nome": "Primor",
-   "dominios": [],
+   "dominios": [
+    "primor.eu"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1514,7 +1542,9 @@
   },
   {
    "nome": "Rakuten TV",
-   "dominios": [],
+   "dominios": [
+    "rakuten.tv"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1532,7 +1562,9 @@
   },
   {
    "nome": "Repsol",
-   "dominios": [],
+   "dominios": [
+    "repsol.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1550,7 +1582,9 @@
   },
   {
    "nome": "Spartoo",
-   "dominios": [],
+   "dominios": [
+    "spartoo.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1568,7 +1602,9 @@
   },
   {
    "nome": "Spyder",
-   "dominios": [],
+   "dominios": [
+    "spyder.com"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1586,7 +1622,9 @@
   },
   {
    "nome": "TheFork",
-   "dominios": [],
+   "dominios": [
+    "thefork.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1604,7 +1642,9 @@
   },
   {
    "nome": "Treatwell",
-   "dominios": [],
+   "dominios": [
+    "treatwell.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1622,7 +1662,9 @@
   },
   {
    "nome": "Twitch",
-   "dominios": [],
+   "dominios": [
+    "twitch.tv"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1640,7 +1682,9 @@
   },
   {
    "nome": "Uber",
-   "dominios": [],
+   "dominios": [
+    "uber.com"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1658,7 +1702,9 @@
   },
   {
    "nome": "Vertbaudet",
-   "dominios": [],
+   "dominios": [
+    "vertbaudet.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
@@ -1676,7 +1722,9 @@
   },
   {
    "nome": "Volcom",
-   "dominios": [],
+   "dominios": [
+    "volcom.com"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
