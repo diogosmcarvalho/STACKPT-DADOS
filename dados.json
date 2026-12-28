@@ -1,2056 +1,2068 @@
 {
-  "atualizado": "2026-12-27",
-  "fonte": "Baseline spread + clubes ACP/Mundo Ageas verificados 2026-12-26",
-  "lojas": [
+ "atualizado": "2026-12-27",
+ "fonte": "Baseline spread + clubes ACP/Mundo Ageas verificados 2026-12-26",
+ "lojas": [
+  {
+   "nome": "Worten",
+   "dominios": [
+    "worten.pt"
+   ],
+   "ofertas": [
     {
-      "nome": "Worten",
-      "dominios": [
-        "worten.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/worten",
-          "notas": "categorias fixas 0.7 a 2.8; max pequenos eletrodomesticos; 1.4 grandes eletrodomesticos gaming informatica smartphones TV",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 2.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/worten-pt",
-          "notas": "categorias 0.5 a 2; max pequenos eletrodomesticos; 1 grandes eletrodomesticos gaming informatica smartphones TV",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 4.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/worten",
-          "notas": "ate 4 sem detalhe categorias na fonte",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 4.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "ate 4 na lista de lojas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Voucher/gift card com 3% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
+     "portal": "Beruby",
+     "taxa": 2.8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/worten",
+     "notas": "categorias fixas 0.7 a 2.8; max pequenos eletrodomesticos; 1.4 grandes eletrodomesticos gaming informatica smartphones TV",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
     },
     {
-      "nome": "FNAC",
-      "dominios": [
-        "fnac.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 2.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/fnac-es",
-          "notas": "loja Fnac ES nao PT; categorias 0.55 a 2.5; max livros papelaria",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "ES"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 1.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/54",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
+     "portal": "LetyShops",
+     "taxa": 2.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/worten-pt",
+     "notas": "categorias 0.5 a 2; max pequenos eletrodomesticos; 1 grandes eletrodomesticos gaming informatica smartphones TV",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
     },
     {
-      "nome": "El Corte Inglés",
-      "dominios": [
-        "elcorteingles.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 3.7,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt/shops/el-corte-ingles-es",
-          "notas": "loja El Corte Ingles ES; cashback so compras de Espanha; categorias 0.95 a 3.7",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "ES"
-        }
-      ]
+     "portal": "Picodi",
+     "taxa": 4.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/worten",
+     "notas": "ate 4 sem detalhe categorias na fonte",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
     },
     {
-      "nome": "Decathlon",
-      "dominios": [
-        "decathlon.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/decathlon",
-          "notas": "categorias fixas 0.7 bicicletas a 2.8 maioria desportos; 2.1 ciclismo e marketplace",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 2.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/shops/decathlon-pt?review_country=PT",
-          "notas": "loja Decathlon PT; categorias 0.5 bicicletas a 2 maioria desportos; 1.5 ciclismo e marketplace",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 4.2,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/decathlon",
-          "notas": "ate 4.2 sem detalhe categorias na fonte",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 4.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "ate 4 na lista de lojas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 3.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 3,5% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 3.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/8",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
+     "portal": "Cashback.pt",
+     "taxa": 4.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "ate 4 na lista de lojas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
     },
     {
-      "nome": "Sport Zone",
-      "dominios": [
-        "sportzone.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 5.6,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/sport-zone",
-          "notas": "por compra online",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 5.7,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/sportzone",
-          "notas": "confirmado tambem gotcashback 2026-12-26",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 3.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "lista completa consultada 2026-12-26",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Tagpeak",
-          "taxa": 0.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://melhordesconto.pt/platform/tagpeak",
-          "notas": "parceira confirmada; minimo garantido 0.5% nos termos Tagpeak; pode crescer",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 6,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Cashback do clube; confirma condições na página da oferta.",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Adidas",
-      "dominios": [
-        "adidas.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 7.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Adidas/",
-          "notas": "taxa verificada 2026-12-26; beruby indica ate 7%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 3.2,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/adidas",
-          "notas": "ate 3.2%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 4.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "ate 4%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Tagpeak",
-          "taxa": 0.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://melhordesconto.pt/platform/tagpeak",
-          "notas": "parceira confirmada; minimo garantido 0.5% nos termos Tagpeak; pode crescer",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 4.45,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Adidas/",
-          "notas": "taxa verificada 2026-12-26",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "ACP",
-          "taxa": 10,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://descontos.acp.pt/offers.action?ref=home",
-          "notas": "10% adicional em artigos já com desconto; 15% em selecionados a preço normal; até 25/01. Código OU cashback de portal — não somar.",
-          "modalidade": "Código exclusivo",
-          "clube": "ACP",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "H&M",
-      "dominios": [
-        "hm.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.1,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/hem",
-          "notas": "compras online 2.1%; categoria saldos 0.7%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Compras o gift card com 8% de desconto e pagas com ele.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 5.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/42",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Lefties",
-      "dominios": [
-        "lefties.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/lefties",
-          "notas": "por compra",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 2.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/lefties",
-          "notas": "loja Lefties ES na pagina Portugal; crawl antigo",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "ES"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 3.2,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/lefties",
-          "notas": "cashback 3.2%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 3.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "lista completa consultada 2026-12-26",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 3.45,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Portals/Compare/beruby-vs-simplybestcoupons/",
-          "notas": "taxas verificadas 2026-12-26",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Cashback do clube.",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "AliExpress",
-      "dominios": [
-        "aliexpress.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 5.6,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
-          "notas": "taxa verificada 26 dez 2026; maximo por categoria",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 5.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/index.php/pt-en/shops/aliexpress-ww?review_country=ES&page=30",
-          "notas": "categorias selecionadas 5%; restantes 1%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 17.3,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
-          "notas": "taxa verificada 26 dez 2026",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 11.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "anunciado ate 11%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Tagpeak",
-          "taxa": 0.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://poupaeganha.pt/tagpeak/",
-          "notas": "loja parceira confirmada; minimo garantido; pode crescer",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 1.25,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
-          "notas": "taxa verificada 26 dez 2026",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "ACP",
-          "taxa": 5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://descontos.acp.pt/offers.action?ref=home",
-          "notas": "Até 5% via clube.",
-          "modalidade": "Conta VIP (clube)",
-          "clube": "ACP",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Temu",
-      "dominios": [
-        "temu.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 18.2,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/temu",
-          "notas": "cliente novo 18.2%; existente 2.1%; maximo 60 EUR",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 5.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/temu?review_country=RO",
-          "notas": "cliente novo 5.5%; existente 1%; sem boost visivel",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 5.8,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/temu",
-          "notas": "anunciado ate 5.8%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 20.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "anunciado ate 20%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 2.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Temu/",
-          "notas": "taxa verificada 26 dez 2026",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "ACP",
-          "taxa": 8,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://descontos.acp.pt/offers.action?ref=home",
-          "notas": "Até 8% via clube.",
-          "modalidade": "Conta VIP (clube)",
-          "clube": "ACP",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Amazon",
-      "dominios": [
-        "amazon.es",
-        "amazon.pt",
-        "amazon.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 10.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/shops/amazon-pt",
-          "notas": "Amazon PT; maximo em Amazon Games; categorias 0.5% a 5%; sem boost visivel",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Booking.com",
-      "dominios": [
-        "booking.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 3.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/shops/bookingcom",
-          "notas": "alojamento 2%; carros pay now 3%; voo valor fixo USD",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 3.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "anunciado ate 3%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Tagpeak",
-          "taxa": 0.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://poupaeganha.pt/tagpeak/",
-          "notas": "loja parceira confirmada; minimo garantido; pode crescer",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/booking-com",
-          "notas": "sem cashback atualmente (0%)",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "Nespresso",
-      "dominios": [
-        "nespresso.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 2.8,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/shops/nespresso-es",
-          "notas": "Nespresso ES; maquinas 2.8%; cafe novo 1.8%; cafe existente 0.8%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "ES"
-        }
-      ]
-    },
-    {
-      "nome": "Notino",
-      "dominios": [
-        "notino.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 0.4,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Notino/",
-          "notas": "taxa verificada 2026-12-26 via GotCashback PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 0.1,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/notino/",
-          "notas": "taxa fixa indicada na pagina PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 3.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "ate 3% na listagem",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 3,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Até 3% via clube.",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Lookfantastic",
-      "dominios": [
-        "lookfantastic.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 0.7,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/lookfantastic/",
-          "notas": "0.7% cliente novo e existente e categorias indicadas; gift cards 0%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 1.3,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/lookfantastic/",
-          "notas": "ate 1.3% na pagina PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 5.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "5% na listagem",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 0.95,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/LOOKFANTASTIC/",
-          "notas": "taxa verificada 2026-12-26 via GotCashback PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Zooplus",
-      "dominios": [
-        "zooplus.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 8.4,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/zooplus/",
-          "notas": "novo 8.4%; 2a e 3a compra 2.8%; existente 2.8%; mais de 400 compras 0%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 3.2,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/at-en/shops/zooplus-pt?review_country=PT",
-          "notas": "Zooplus Portugal; novo 3.2%; 2 a 3 encomendas 1%; existente 1%",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 8.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/zooplus/",
-          "notas": "ate 8.5% na pagina PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 2.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/all-shops",
-          "notas": "ate 2.5% na listagem",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "SimplyBestCoupons",
-          "taxa": 0.6,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.gotcashback.com/Stores/Zooplus/",
-          "notas": "taxa verificada 2026-12-26 via GotCashback PT",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "IKEA",
-      "dominios": [
-        "ikea.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 5% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 3.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/4",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Mango",
-      "dominios": [
-        "mango.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 8% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Pingo Doce",
-      "dominios": [
-        "pingodoce.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 5% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "ACP Loja",
-          "taxa": 10.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://loja.acp.pt/products/6673-cartao-presente-acp-pingo-doce.aspx",
-          "notas": "DESCONTO IMEDIATO no pagamento (não é cashback posterior): pagas 90€ por um voucher de 100€. cartão-presente exclusivo sócios ACP: 50€ por 45€, 100€ por 90€, 200€ por 180€; stock limitado, esgota normalmente todas as semanas — comprar no início da semana; validade 1 ano; usável no Pingo Doce, até na cafetaria; não existe no Mundo Ageas (5%)",
-          "modalidade": "Gift card",
-          "clube": "ACP",
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Sephora",
-      "dominios": [
-        "sephora.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 4,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 4% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 6.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/17",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "LEGO",
-      "dominios": [
-        "lego.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Gift card com 5% de desconto.",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Swarovski",
-      "dominios": [
-        "swarovski.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 12.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "gift card; catálogo público Ageas",
-          "modalidade": "Gift card",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 2.8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/",
-          "notas": "taxa mostrada pela extensão Beruby nos resultados Google",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 10.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/41",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Douglas",
-      "dominios": [
-        "douglas.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "LetyShops",
-          "taxa": 14.0,
-          "tipo": "boost",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/douglas-pt",
-          "notas": "boost X4 sobre 3,5% base; ativação única, válido 10h após ativar (visto 2026-12-27); código EXTRA10 da app Douglas pode anular o cashback — escolher um caminho",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Stradivarius",
-      "dominios": [
-        "stradivarius.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5.0,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Conta Cashback; catálogo público Ageas; grupo Inditex",
-          "modalidade": "Conta Cashback",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Pull&Bear",
-      "dominios": [
-        "pullandbear.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 4.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Conta Cashback; catálogo público Ageas; grupo Inditex",
-          "modalidade": "Conta Cashback",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Pandora",
-      "dominios": [
-        "pandora.net"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "Conta Cashback; catálogo público Ageas",
-          "modalidade": "Conta Cashback",
-          "clube": "Mundo Ageas",
-          "verificado": "2026-12-26",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Primark",
-      "dominios": [
-        "primark.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 9.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/",
-          "notas": "cartão-presente Beruby, loja física; cashback creditado no saldo Beruby (screenshot Diogo 2026-12-27)",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Norauto",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 5.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "BP",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 2.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (postos aderentes); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Domino's",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 1.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Globaldata",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 1.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "iStore",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 1.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Xiaomi",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 1.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "JOM",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "MB WAY UP!",
-          "taxa": 3.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.mbway.pt/semana-do-consumidor/",
-          "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
-          "modalidade": "MB WAY",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Airbnb",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/46",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 4,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "gift card clube -4%",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "nome": "Bolt",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 5.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/169",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Cooltra",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 7.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/167",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Darty",
-      "dominios": [
-        "darty.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/64",
-          "notas": "cartão-presente Beruby (loja física); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "GetYourGuide",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 6.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/58",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        },
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 6,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "gift card clube -6%",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "nome": "Moeve",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 3.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/165",
-          "notas": "cartão-presente Beruby (loja física); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Nintendo",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 4.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/23",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Primor",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/168",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Rakuten TV",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 9.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/178",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Repsol",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 1.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/174",
-          "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Spartoo",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 9.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/59",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Spyder",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 10.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/68",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "TheFork",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 5.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/177",
-          "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Treatwell",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 6.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/176",
-          "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Twitch",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 4.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/9",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Uber",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 2.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/10",
-          "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Vertbaudet",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 7.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/40",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Volcom",
-      "dominios": [],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 10.0,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/gift_card/detail/65",
-          "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
-          "modalidade": "Gift card",
-          "clube": null,
-          "verificado": "2026-12-27",
-          "pais": "PT"
-        }
-      ]
-    },
-    {
-      "nome": "Hotéis.com",
-      "dominios": [
-        "hoteis.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 7,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "cashback clube até 7% em alojamento",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 4,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/hoteles-com",
-          "notas": "site espanhol; hotel 4, carro 1.2, com cupao 0",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "ES",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 2.65,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/hoteles-com-es",
-          "notas": "Hotels.com ES; estadia 2.65, carro 0.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "ES",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 1,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/hoteis-com",
-          "notas": "ate 1 sem categorias publicadas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/retailer/hoteis-com",
-          "notas": "hoteis 3, vacation rentals 1.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "NH Hotel Group",
-      "dominios": [
-        "nh-hotels.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 10,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "cashback clube até 10%",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 3.5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/minor-hoteis-(antes-nh-hoteis)",
-          "notas": "reserva NH 3.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 1,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/nh-hotels",
-          "notas": "sem categorias publicadas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "Pestana Hotel Group",
-      "dominios": [
-        "pestana.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 8,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "gift card clube -8%",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "nome": "Logitravel",
-      "dominios": [
-        "logitravel.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 4,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "cashback clube -4% e até 3% noutras categorias",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        },
-        {
-          "portal": "Beruby",
-          "taxa": 3.1,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/logitravel",
-          "notas": "voo+hotel/pacotes 3.1; hotel/cruzeiros 2.76",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 1.9,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/logitravel-pt",
-          "notas": "hotel 1.9, voos 0.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 3.6,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/logitravel",
-          "notas": "sem categorias publicadas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 2.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/retailer/logitravel",
-          "notas": "hoteis ate 2.5, pacotes 2, cruzeiros 1",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "SANA Hotels",
-      "dominios": [
-        "sanahotels.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "cashback clube -3%",
-          "modalidade": "Conta Cashback (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "nome": "Odisseias",
-      "dominios": [
-        "odisseias.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Mundo Ageas",
-          "taxa": 5,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-          "notas": "gift card clube -5%",
-          "modalidade": "Gift card (clube)",
-          "clube": "Mundo Ageas",
-          "pais": "PT",
-          "verificado": "2026-12-26"
-        }
-      ]
-    },
-    {
-      "nome": "Expedia",
-      "dominios": [
-        "expedia.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 3.5,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/expedia",
-          "notas": "Expedia.es; hotel 3.5, hotel+voo 2.35, voo 0.75€, carro 4.50€",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "ES",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 4,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/retailer/expedia",
-          "notas": "hoteis 4, pacotes 2, carros 1.5, voos 0.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "Agoda",
-      "dominios": [
-        "agoda.com"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 4.2,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/agoda",
-          "notas": "reserva hotel concluida 4.2; outros 0",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/agoda-eu",
-          "notas": "so reserva hotel",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 4.3,
-          "tipo": "garantida",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/agoda",
-          "notas": "sem categorias publicadas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "nome": "eDreams",
-      "dominios": [
-        "edreams.pt"
-      ],
-      "ofertas": [
-        {
-          "portal": "Beruby",
-          "taxa": 4.2,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://pt.beruby.com/edreams",
-          "notas": "hotel Prime 1a vez 4.2; hotel 1.4; carro 4.2; min 20€",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "LetyShops",
-          "taxa": 3,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://letyshops.com/pt-en/shops/edreams-pt",
-          "notas": "hotel 3, carro 1.5, voos 1; min 20€",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Picodi",
-          "taxa": 4.3,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.picodi.com/pt/edreams",
-          "notas": "sem categorias publicadas",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        },
-        {
-          "portal": "Cashback.pt",
-          "taxa": 6,
-          "tipo": "ate",
-          "valorFixo": null,
-          "url": "https://www.cashback.pt/retailer/edreams",
-          "notas": "carros 6, hoteis 3, pacotes 1, voos 0.5",
-          "modalidade": "Cashback portal",
-          "clube": null,
-          "pais": "PT",
-          "verificado": "2026-12-27"
-        }
-      ]
+     "portal": "Mundo Ageas",
+     "taxa": 3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Voucher/gift card com 3% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
     }
-  ]
+   ]
+  },
+  {
+   "nome": "FNAC",
+   "dominios": [
+    "fnac.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 2.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/fnac-es",
+     "notas": "loja Fnac ES nao PT; categorias 0.55 a 2.5; max livros papelaria",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "ES"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 1.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/54",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cartão FNAC",
+     "taxa": 5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.fnac.pt/Magazine/home_adherents.asp",
+     "notas": "5% em saldo Cartão FNAC (1% consolas/Apple/smartphones); 10% desconto imediato em livros; saldo validade 6 meses; cartão 15€/3 anos",
+     "modalidade": "Saldo fidelização",
+     "clube": "FNAC",
+     "verificado": "2026-12-28",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "El Corte Inglés",
+   "dominios": [
+    "elcorteingles.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 3.7,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt/shops/el-corte-ingles-es",
+     "notas": "loja El Corte Ingles ES; cashback so compras de Espanha; categorias 0.95 a 3.7",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "ES"
+    }
+   ]
+  },
+  {
+   "nome": "Decathlon",
+   "dominios": [
+    "decathlon.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/decathlon",
+     "notas": "categorias fixas 0.7 bicicletas a 2.8 maioria desportos; 2.1 ciclismo e marketplace",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 2.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/shops/decathlon-pt?review_country=PT",
+     "notas": "loja Decathlon PT; categorias 0.5 bicicletas a 2 maioria desportos; 1.5 ciclismo e marketplace",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 4.2,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/decathlon",
+     "notas": "ate 4.2 sem detalhe categorias na fonte",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 4.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "ate 4 na lista de lojas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 3.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 3,5% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 3.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/8",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Sport Zone",
+   "dominios": [
+    "sportzone.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 5.6,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/sport-zone",
+     "notas": "por compra online",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 5.7,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/sportzone",
+     "notas": "confirmado tambem gotcashback 2026-12-26",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 3.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "lista completa consultada 2026-12-26",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Tagpeak",
+     "taxa": 0.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://melhordesconto.pt/platform/tagpeak",
+     "notas": "parceira confirmada; minimo garantido 0.5% nos termos Tagpeak; pode crescer",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 6,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Cashback do clube; confirma condições na página da oferta.",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Adidas",
+   "dominios": [
+    "adidas.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 7.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Adidas/",
+     "notas": "taxa verificada 2026-12-26; beruby indica ate 7%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 3.2,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/adidas",
+     "notas": "ate 3.2%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 4.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "ate 4%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Tagpeak",
+     "taxa": 0.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://melhordesconto.pt/platform/tagpeak",
+     "notas": "parceira confirmada; minimo garantido 0.5% nos termos Tagpeak; pode crescer",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 4.45,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Adidas/",
+     "notas": "taxa verificada 2026-12-26",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "ACP",
+     "taxa": 10,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://descontos.acp.pt/offers.action?ref=home",
+     "notas": "10% adicional em artigos já com desconto; 15% em selecionados a preço normal; até 25/01. Código OU cashback de portal — não somar.",
+     "modalidade": "Código exclusivo",
+     "clube": "ACP",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "H&M",
+   "dominios": [
+    "hm.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.1,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/hem",
+     "notas": "compras online 2.1%; categoria saldos 0.7%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Compras o gift card com 8% de desconto e pagas com ele.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 5.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/42",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Lefties",
+   "dominios": [
+    "lefties.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/lefties",
+     "notas": "por compra",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 2.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/lefties",
+     "notas": "loja Lefties ES na pagina Portugal; crawl antigo",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "ES"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 3.2,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/lefties",
+     "notas": "cashback 3.2%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 3.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "lista completa consultada 2026-12-26",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 3.45,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Portals/Compare/beruby-vs-simplybestcoupons/",
+     "notas": "taxas verificadas 2026-12-26",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Cashback do clube.",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "AliExpress",
+   "dominios": [
+    "aliexpress.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 5.6,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
+     "notas": "taxa verificada 26 dez 2026; maximo por categoria",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 5.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/index.php/pt-en/shops/aliexpress-ww?review_country=ES&page=30",
+     "notas": "categorias selecionadas 5%; restantes 1%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 17.3,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
+     "notas": "taxa verificada 26 dez 2026",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 11.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "anunciado ate 11%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Tagpeak",
+     "taxa": 0.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://poupaeganha.pt/tagpeak/",
+     "notas": "loja parceira confirmada; minimo garantido; pode crescer",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 1.25,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Aliexpress/",
+     "notas": "taxa verificada 26 dez 2026",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "ACP",
+     "taxa": 5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://descontos.acp.pt/offers.action?ref=home",
+     "notas": "Até 5% via clube.",
+     "modalidade": "Conta VIP (clube)",
+     "clube": "ACP",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Temu",
+   "dominios": [
+    "temu.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 18.2,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/temu",
+     "notas": "cliente novo 18.2%; existente 2.1%; maximo 60 EUR",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 5.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/temu?review_country=RO",
+     "notas": "cliente novo 5.5%; existente 1%; sem boost visivel",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 5.8,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/temu",
+     "notas": "anunciado ate 5.8%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 20.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "anunciado ate 20%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 2.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Temu/",
+     "notas": "taxa verificada 26 dez 2026",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "ACP",
+     "taxa": 8,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://descontos.acp.pt/offers.action?ref=home",
+     "notas": "Até 8% via clube.",
+     "modalidade": "Conta VIP (clube)",
+     "clube": "ACP",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Amazon",
+   "dominios": [
+    "amazon.es",
+    "amazon.pt",
+    "amazon.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 10.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/shops/amazon-pt",
+     "notas": "Amazon PT; maximo em Amazon Games; categorias 0.5% a 5%; sem boost visivel",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Booking.com",
+   "dominios": [
+    "booking.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 3.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/shops/bookingcom",
+     "notas": "alojamento 2%; carros pay now 3%; voo valor fixo USD",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 3.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "anunciado ate 3%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Tagpeak",
+     "taxa": 0.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://poupaeganha.pt/tagpeak/",
+     "notas": "loja parceira confirmada; minimo garantido; pode crescer",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/booking-com",
+     "notas": "sem cashback atualmente (0%)",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "Nespresso",
+   "dominios": [
+    "nespresso.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 2.8,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/shops/nespresso-es",
+     "notas": "Nespresso ES; maquinas 2.8%; cafe novo 1.8%; cafe existente 0.8%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "ES"
+    }
+   ]
+  },
+  {
+   "nome": "Notino",
+   "dominios": [
+    "notino.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 0.4,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Notino/",
+     "notas": "taxa verificada 2026-12-26 via GotCashback PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 0.1,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/notino/",
+     "notas": "taxa fixa indicada na pagina PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 3.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "ate 3% na listagem",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 3,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Até 3% via clube.",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Lookfantastic",
+   "dominios": [
+    "lookfantastic.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 0.7,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/lookfantastic/",
+     "notas": "0.7% cliente novo e existente e categorias indicadas; gift cards 0%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 1.3,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/lookfantastic/",
+     "notas": "ate 1.3% na pagina PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 5.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "5% na listagem",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 0.95,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/LOOKFANTASTIC/",
+     "notas": "taxa verificada 2026-12-26 via GotCashback PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Zooplus",
+   "dominios": [
+    "zooplus.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 8.4,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/zooplus/",
+     "notas": "novo 8.4%; 2a e 3a compra 2.8%; existente 2.8%; mais de 400 compras 0%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 3.2,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/at-en/shops/zooplus-pt?review_country=PT",
+     "notas": "Zooplus Portugal; novo 3.2%; 2 a 3 encomendas 1%; existente 1%",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 8.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/zooplus/",
+     "notas": "ate 8.5% na pagina PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 2.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/all-shops",
+     "notas": "ate 2.5% na listagem",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "SimplyBestCoupons",
+     "taxa": 0.6,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.gotcashback.com/Stores/Zooplus/",
+     "notas": "taxa verificada 2026-12-26 via GotCashback PT",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "IKEA",
+   "dominios": [
+    "ikea.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 5% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 3.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/4",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Mango",
+   "dominios": [
+    "mango.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 8% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Pingo Doce",
+   "dominios": [
+    "pingodoce.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 5% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "ACP Loja",
+     "taxa": 10.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://loja.acp.pt/products/6673-cartao-presente-acp-pingo-doce.aspx",
+     "notas": "DESCONTO IMEDIATO no pagamento (não é cashback posterior): pagas 90€ por um voucher de 100€. cartão-presente exclusivo sócios ACP: 50€ por 45€, 100€ por 90€, 200€ por 180€; stock limitado, esgota normalmente todas as semanas — comprar no início da semana; validade 1 ano; usável no Pingo Doce, até na cafetaria; não existe no Mundo Ageas (5%)",
+     "modalidade": "Gift card",
+     "clube": "ACP",
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Sephora",
+   "dominios": [
+    "sephora.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 4,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 4% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 6.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/17",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "LEGO",
+   "dominios": [
+    "lego.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Gift card com 5% de desconto.",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Swarovski",
+   "dominios": [
+    "swarovski.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 12.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "gift card; catálogo público Ageas",
+     "modalidade": "Gift card",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 2.8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/",
+     "notas": "taxa mostrada pela extensão Beruby nos resultados Google",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 10.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/41",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Douglas",
+   "dominios": [
+    "douglas.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "LetyShops",
+     "taxa": 14.0,
+     "tipo": "boost",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/douglas-pt",
+     "notas": "boost X4 sobre 3,5% base; ativação única, válido 10h após ativar (visto 2026-12-27); código EXTRA10 da app Douglas pode anular o cashback — escolher um caminho",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Stradivarius",
+   "dominios": [
+    "stradivarius.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5.0,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Conta Cashback; catálogo público Ageas; grupo Inditex",
+     "modalidade": "Conta Cashback",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Pull&Bear",
+   "dominios": [
+    "pullandbear.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 4.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Conta Cashback; catálogo público Ageas; grupo Inditex",
+     "modalidade": "Conta Cashback",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Pandora",
+   "dominios": [
+    "pandora.net"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Conta Cashback; catálogo público Ageas",
+     "modalidade": "Conta Cashback",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-26",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Primark",
+   "dominios": [
+    "primark.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 9.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/",
+     "notas": "cartão-presente Beruby, loja física; cashback creditado no saldo Beruby (screenshot Diogo 2026-12-27)",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Norauto",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 5.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "BP",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 2.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (postos aderentes); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Domino's",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 1.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Globaldata",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 1.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "iStore",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 1.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Xiaomi",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 1.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "JOM",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "MB WAY UP!",
+     "taxa": 3.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.mbway.pt/semana-do-consumidor/",
+     "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
+     "modalidade": "MB WAY",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Airbnb",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/46",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 4,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "gift card clube -4%",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "nome": "Bolt",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 5.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/169",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Cooltra",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 7.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/167",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Darty",
+   "dominios": [
+    "darty.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/64",
+     "notas": "cartão-presente Beruby (loja física); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "GetYourGuide",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 6.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/58",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 6,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "gift card clube -6%",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "nome": "Moeve",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 3.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/165",
+     "notas": "cartão-presente Beruby (loja física); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Nintendo",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 4.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/23",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Primor",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/168",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Rakuten TV",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 9.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/178",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Repsol",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 1.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/174",
+     "notas": "cartão-presente Beruby (física+online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Spartoo",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 9.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/59",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Spyder",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 10.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/68",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "TheFork",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 5.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/177",
+     "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Treatwell",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 6.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/176",
+     "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Twitch",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 4.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/9",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Uber",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 2.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/10",
+     "notas": "cartão-presente Beruby (via app); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Vertbaudet",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 7.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/40",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Volcom",
+   "dominios": [],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 10.0,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/gift_card/detail/65",
+     "notas": "cartão-presente Beruby (online); cashback no saldo Beruby",
+     "modalidade": "Gift card",
+     "clube": null,
+     "verificado": "2026-12-27",
+     "pais": "PT"
+    }
+   ]
+  },
+  {
+   "nome": "Hotéis.com",
+   "dominios": [
+    "hoteis.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 7,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "cashback clube até 7% em alojamento",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 4,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/hoteles-com",
+     "notas": "site espanhol; hotel 4, carro 1.2, com cupao 0",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "ES",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 2.65,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/hoteles-com-es",
+     "notas": "Hotels.com ES; estadia 2.65, carro 0.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "ES",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 1,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/hoteis-com",
+     "notas": "ate 1 sem categorias publicadas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/retailer/hoteis-com",
+     "notas": "hoteis 3, vacation rentals 1.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "NH Hotel Group",
+   "dominios": [
+    "nh-hotels.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 10,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "cashback clube até 10%",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 3.5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/minor-hoteis-(antes-nh-hoteis)",
+     "notas": "reserva NH 3.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 1,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/nh-hotels",
+     "notas": "sem categorias publicadas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "Pestana Hotel Group",
+   "dominios": [
+    "pestana.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "gift card clube -8%",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "nome": "Logitravel",
+   "dominios": [
+    "logitravel.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 4,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "cashback clube -4% e até 3% noutras categorias",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    },
+    {
+     "portal": "Beruby",
+     "taxa": 3.1,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/logitravel",
+     "notas": "voo+hotel/pacotes 3.1; hotel/cruzeiros 2.76",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 1.9,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/logitravel-pt",
+     "notas": "hotel 1.9, voos 0.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 3.6,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/logitravel",
+     "notas": "sem categorias publicadas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 2.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/retailer/logitravel",
+     "notas": "hoteis ate 2.5, pacotes 2, cruzeiros 1",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "SANA Hotels",
+   "dominios": [
+    "sanahotels.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "cashback clube -3%",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "nome": "Odisseias",
+   "dominios": [
+    "odisseias.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 5,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "gift card clube -5%",
+     "modalidade": "Gift card (clube)",
+     "clube": "Mundo Ageas",
+     "pais": "PT",
+     "verificado": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "nome": "Expedia",
+   "dominios": [
+    "expedia.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 3.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/expedia",
+     "notas": "Expedia.es; hotel 3.5, hotel+voo 2.35, voo 0.75€, carro 4.50€",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "ES",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 4,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/retailer/expedia",
+     "notas": "hoteis 4, pacotes 2, carros 1.5, voos 0.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "Agoda",
+   "dominios": [
+    "agoda.com"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 4.2,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/agoda",
+     "notas": "reserva hotel concluida 4.2; outros 0",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/agoda-eu",
+     "notas": "so reserva hotel",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 4.3,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/agoda",
+     "notas": "sem categorias publicadas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "nome": "eDreams",
+   "dominios": [
+    "edreams.pt"
+   ],
+   "ofertas": [
+    {
+     "portal": "Beruby",
+     "taxa": 4.2,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://pt.beruby.com/edreams",
+     "notas": "hotel Prime 1a vez 4.2; hotel 1.4; carro 4.2; min 20€",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "LetyShops",
+     "taxa": 3,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://letyshops.com/pt-en/shops/edreams-pt",
+     "notas": "hotel 3, carro 1.5, voos 1; min 20€",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Picodi",
+     "taxa": 4.3,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.picodi.com/pt/edreams",
+     "notas": "sem categorias publicadas",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    },
+    {
+     "portal": "Cashback.pt",
+     "taxa": 6,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://www.cashback.pt/retailer/edreams",
+     "notas": "carros 6, hoteis 3, pacotes 1, voos 0.5",
+     "modalidade": "Cashback portal",
+     "clube": null,
+     "pais": "PT",
+     "verificado": "2026-12-27"
+    }
+   ]
+  }
+ ]
 }
