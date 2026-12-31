@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-30",
- "fonte": "Baseline spread + clubes ACP/Mundo Ageas; recolha 2026-12-30: Ageas Cashback 55 + Gift Cards 33 confirmados sem alterações face a 2026-12-29 e MB WAY UP! confirmado sem alterações nas lojas da base; Beruby gift cards inacessível sem login em 2026-12-30 (3.º dia; mantidas taxas de 2026-12-27)",
+ "atualizado": "2026-12-31",
+ "fonte": "Baseline spread + clubes ACP/Mundo Ageas; recolha 2026-12-31: Ageas Cashback 55 sem alterações, Gift Cards 33->24 (saíram MANGO -8%, Global Hotel Card -6%, Prénatal -5%, Decathlon -3,5%, Sephora -4%, LEGO -5%, Swarovski -12%, Roblox -4%, GetYourGuide -6%; ausência confirmada por pesquisa no site; na base removidas as 6 ofertas Ageas gift dessas lojas e acrescentado Conta Cashback Decathlon até 3,5% / GetYourGuide -4%); MB WAY UP! confirmado sem alterações nas lojas da base; Beruby gift cards inacessível sem login em 2026-12-31 (4.º dia; mantidas taxas de 2026-12-27)",
  "lojas": [
   {
    "nome": "Worten",
@@ -65,7 +65,7 @@
      "notas": "Voucher/gift card com 3% de desconto.",
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -189,18 +189,6 @@
      "pais": "PT"
     },
     {
-     "portal": "Mundo Ageas",
-     "taxa": 3.5,
-     "tipo": "garantida",
-     "valorFixo": null,
-     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "Gift card com 3,5% de desconto.",
-     "modalidade": "Gift card (clube)",
-     "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
-     "pais": "PT"
-    },
-    {
      "portal": "Beruby",
      "taxa": 3.5,
      "tipo": "garantida",
@@ -210,6 +198,18 @@
      "modalidade": "Gift card",
      "clube": null,
      "verificado": "2026-12-27",
+     "pais": "PT"
+    },
+    {
+     "portal": "Mundo Ageas",
+     "taxa": 3.5,
+     "tipo": "ate",
+     "valorFixo": null,
+     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
+     "notas": "Conta Cashback até 3,5% no separador Cashback Ageas 2026-12-31 (gift card -3,5% removido do catálogo nesse dia).",
+     "modalidade": "Conta Cashback (clube)",
+     "clube": "Mundo Ageas",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -277,7 +277,7 @@
      "notas": "Cashback do clube; confirma condições na página da oferta.",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -389,7 +389,7 @@
      "notas": "Compras o gift card com 8% de desconto e pagas com ele.",
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     },
     {
@@ -481,7 +481,7 @@
      "notas": "Cashback do clube.",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -807,7 +807,7 @@
      "notas": "Conta Cashback até 3% no separador Cashback Ageas 2026-12-29 (voltou; ausente em 2026-12-28)",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -951,7 +951,7 @@
      "notas": "Gift card com 5% de desconto.",
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     },
     {
@@ -964,26 +964,6 @@
      "modalidade": "Gift card",
      "clube": null,
      "verificado": "2026-12-27",
-     "pais": "PT"
-    }
-   ]
-  },
-  {
-   "nome": "Mango",
-   "dominios": [
-    "mango.com"
-   ],
-   "ofertas": [
-    {
-     "portal": "Mundo Ageas",
-     "taxa": 8,
-     "tipo": "garantida",
-     "valorFixo": null,
-     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "Gift card com 8% de desconto.",
-     "modalidade": "Gift card (clube)",
-     "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
      "pais": "PT"
     }
    ]
@@ -1003,7 +983,7 @@
      "notas": "Gift card com 5% de desconto.",
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     },
     {
@@ -1027,18 +1007,6 @@
    ],
    "ofertas": [
     {
-     "portal": "Mundo Ageas",
-     "taxa": 4,
-     "tipo": "garantida",
-     "valorFixo": null,
-     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "Gift card com 4% de desconto.",
-     "modalidade": "Gift card (clube)",
-     "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
-     "pais": "PT"
-    },
-    {
      "portal": "Beruby",
      "taxa": 6.0,
      "tipo": "garantida",
@@ -1053,43 +1021,11 @@
    ]
   },
   {
-   "nome": "LEGO",
-   "dominios": [
-    "lego.com"
-   ],
-   "ofertas": [
-    {
-     "portal": "Mundo Ageas",
-     "taxa": 5,
-     "tipo": "garantida",
-     "valorFixo": null,
-     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "Gift card com 5% de desconto.",
-     "modalidade": "Gift card (clube)",
-     "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
-     "pais": "PT"
-    }
-   ]
-  },
-  {
    "nome": "Swarovski",
    "dominios": [
     "swarovski.com"
    ],
    "ofertas": [
-    {
-     "portal": "Mundo Ageas",
-     "taxa": 12,
-     "tipo": "garantida",
-     "valorFixo": null,
-     "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "gift card; catálogo público Ageas",
-     "modalidade": "Gift card",
-     "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
-     "pais": "PT"
-    },
     {
      "portal": "Beruby",
      "taxa": 2.8,
@@ -1143,7 +1079,7 @@
      "notas": "Conta Cashback -6% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1163,7 +1099,7 @@
      "notas": "Conta Cashback até 5% no catálogo Ageas 2026-12-29 (texto 'Até 5%', não taxa fixa); grupo Inditex",
      "modalidade": "Conta Cashback",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1183,7 +1119,7 @@
      "notas": "Conta Cashback -4,5% no catálogo Ageas 2026-12-29 (era -5% em 2026-12-28 e -4,5% em 2026-12-26); grupo Inditex",
      "modalidade": "Conta Cashback",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1203,7 +1139,7 @@
      "notas": "Conta Cashback; catálogo público Ageas",
      "modalidade": "Conta Cashback",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1243,7 +1179,7 @@
      "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1263,7 +1199,7 @@
      "notas": "2% cashback MB WAY UP postos aderentes, compra mínima 30€, até 31/12/2026 (app; site MB WAY mostra agora também 2% em 2026-12-29)",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1283,7 +1219,7 @@
      "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1303,7 +1239,7 @@
      "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     },
     {
@@ -1315,7 +1251,7 @@
      "notas": "Conta Cashback até 4% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1335,7 +1271,7 @@
      "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1355,7 +1291,7 @@
      "notas": "pagar com MB WAY (lojas físicas); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1375,7 +1311,7 @@
      "notas": "pagar com MB WAY (todos os pagamentos MB WAY); exclui cashback do cartão; saldo UP levanta em múltiplos de 10€",
      "modalidade": "MB WAY",
      "clube": null,
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1408,7 +1344,7 @@
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
      "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31"
     }
    ]
   },
@@ -1492,15 +1428,15 @@
     },
     {
      "portal": "Mundo Ageas",
-     "taxa": 6,
+     "taxa": 4,
      "tipo": "garantida",
      "valorFixo": null,
      "url": "https://cartaomundo.ageas.pt/offers.action?ref=home",
-     "notas": "gift card clube -6%",
-     "modalidade": "Gift card (clube)",
+     "notas": "Conta Cashback -4% no separador Cashback Ageas 2026-12-31 (gift card -6% removido do catálogo nesse dia).",
+     "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31",
+     "pais": "PT"
     }
    ]
   },
@@ -1631,7 +1567,7 @@
      "notas": "Conta Cashback -7% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1763,7 +1699,7 @@
      "notas": "Conta Cashback -5% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1804,7 +1740,7 @@
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
      "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31"
     },
     {
      "portal": "Beruby",
@@ -1895,7 +1831,7 @@
      "notas": "Conta Cashback até 10% no separador Cashback Ageas 2026-12-29 (voltou; ausente em 2026-12-28)",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -1916,7 +1852,7 @@
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
      "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31"
     }
    ]
   },
@@ -1983,7 +1919,7 @@
      "notas": "Conta Cashback -4% no separador Cashback Ageas 2026-12-29 (voltou; há também oferta circuitos até 3%)",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -2004,7 +1940,7 @@
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
      "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31"
     }
    ]
   },
@@ -2024,7 +1960,7 @@
      "modalidade": "Gift card (clube)",
      "clube": "Mundo Ageas",
      "pais": "PT",
-     "verificado": "2026-12-30"
+     "verificado": "2026-12-31"
     }
    ]
   },
@@ -2175,7 +2111,7 @@
      "notas": "Conta Cashback -10% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -2195,7 +2131,7 @@
      "notas": "Conta Cashback até 5% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -2215,7 +2151,7 @@
      "notas": "Conta Cashback até 10% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -2235,7 +2171,7 @@
      "notas": "Conta Cashback -5% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
@@ -2255,7 +2191,7 @@
      "notas": "Conta Cashback até 5% no separador Cashback Ageas 2026-12-29",
      "modalidade": "Conta Cashback (clube)",
      "clube": "Mundo Ageas",
-     "verificado": "2026-12-30",
+     "verificado": "2026-12-31",
      "pais": "PT"
     }
    ]
