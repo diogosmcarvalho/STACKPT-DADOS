@@ -1244,6 +1244,18 @@
      "clube": "Mundo Ageas",
      "verificado": "2027-01-02",
      "pais": "PT"
+    },
+    {
+     "portal": "ACP",
+     "taxa": 8,
+     "tipo": "garantida",
+     "valorFixo": null,
+     "url": "https://descontos.acp.pt/offers.action?ref=home",
+     "notas": "Gift card clube -8%; SEM STOCK em 2027-01-02 (confirmado por Diogo ao comprar); código de ativação expira 3 meses após receção",
+     "modalidade": "Gift card (clube)",
+     "clube": "ACP",
+     "verificado": "2027-01-02",
+     "pais": "PT"
     }
    ]
   },
