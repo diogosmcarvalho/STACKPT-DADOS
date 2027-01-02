@@ -986,7 +986,9 @@
   },
   {
    "nome": "La Redoute",
-   "dominio": "laredoute.pt",
+   "dominios": [
+    "laredoute.pt"
+   ],
    "ofertas": [
     {
      "portal": "Beruby",
